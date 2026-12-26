@@ -21,7 +21,7 @@ CircleCI, GitHub Actions, Jenkins
 
 ## Education
 
-- Advanced Diploma, Game Programming, Centennial College, Toronto (High Honours)
+- Advanced Diploma, Game Programming, Centennial College, Toronto
 - Analysis and Systems Development, Faculdade Impacta, São Paulo
 
 ## Contact
