@@ -1,57 +1,29 @@
-<!--
-**MaxwelSantana/MaxwelSantana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Maxwel Santana
 
-Here are some ideas to get you started:
+Software engineer. I build AI agents that write, fix and ship code, and the full-stack systems around them. 8+ years with Java, Python and TypeScript. Vancouver, BC.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-### Hi there <img width="30" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Hi.gif" />
+## What I build
 
-# I'm Maxwel!
+- **AI coding agents:** agents that plan, write, test and open pull requests across multiple repos. Python, LangGraph, Claude Agent SDK.
+- **Evals:** tools that score agent output with gold tests, LLM judges and static analysis.
+- **MCP servers:** existing APIs turned into tools that agents call directly.
+- **Integrations:** third-party integrations with Jira, Sauce Labs, Kobiton and LambdaTest, plus internal systems on Azure.
+- **Infrastructure:** agents running headless on cloud VMs, one dev container per repo.
+- **Full stack:** Java and Spring Boot on the backend, React and Meteor on the front.
 
-- 💻 I'm Full-Stack Developer!
-- 🏡 I’m from Brazil.
-- 🌱 I’m currently learning about reactjs, HTML, CSS and front-end stuff.
-- :outbox_tray: 2021 Goals: create a new project and find a new job.
+## Stack
 
+Java, Python, TypeScript, JavaScript, SQL  
+Spring Boot, Node.js, React, Meteor  
+LangGraph, Claude Agent SDK, MCP  
+Azure, Docker, PostgreSQL, MongoDB, Redis  
+CircleCI, GitHub Actions, Jenkins
 
-## Find me
+## Education
 
-<div>
-  <a href="https://github.com/MaxwelSantana" target="_blank">
-     <img alt="Github Badge" src="https://img.shields.io/badge/-Github-000?style=flat-square&logo=Github&logoColor=white&link=https://github.com/MaxwelSantana" target="_blank"/>
-  </a>
-  <a href="https://www.linkedin.com/in/maxwel-santana-27ab024b/" target="_blank">
-     <img alt="Linkedin Badge" src="https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/maxwel-santana-27ab024b"/>
-  </a>
-</div>
+- Advanced Diploma, Game Programming, Centennial College, Toronto (High Honours)
+- Analysis and Systems Development, Faculdade Impacta, São Paulo
 
-----------------------------------------------------------------------------------
+## Contact
 
-<div>
-  <a href="https://github.com/maxwelsantana">
-  <img alt="Maxwel's GitHub stats" height="180em" src="https://github-readme-stats.vercel.app/api?username=maxwelsantana&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
-  <img alt="Top Langs" height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maxwelsantana&layout=compact&langs_count=7&theme=radical"/>
-  </a>
-</div>
-
-<br/>
-
-<div>
-  <img align="center" alt="React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg"/>
-  <img align="center" alt="JavaScript" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-</div>
-
-
-- Thanks for visiting.
-
-- Enjoy it!! o/
-
-----------------------------------------------------------------------------------
+[LinkedIn](https://www.linkedin.com/in/maxwel-nogueira-santana)
